@@ -1,0 +1,1322 @@
+{
+  "vectors": [
+    {
+      "domain": "ledger",
+      "scope": "lab_A-0",
+      "space": "fjell:s1:Ledger:1:lab_A-0",
+      "token": "[\"account\",\"acct-7\"]",
+      "owner": "",
+      "item": {
+        "key": {
+          "kt": "account",
+          "pk": "acct-7"
+        },
+        "events": {
+          "created": {
+            "at": "2026-11-02T09:15:00.000Z"
+          },
+          "updated": {
+            "at": "2026-11-02T09:15:00.000Z"
+          },
+          "deleted": {
+            "at": null
+          }
+        },
+        "label": "Travel"
+      },
+      "body": "{\"item\":{\"events\":{\"created\":{\"at\":\"2026-11-02T09:15:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-11-02T09:15:00.000Z\"}},\"key\":{\"kt\":\"account\",\"pk\":\"acct-7\"},\"label\":\"Travel\"},\"space\":\"fjell:s1:Ledger:1:lab_A-0\"}"
+    },
+    {
+      "domain": "ledger",
+      "scope": "lab_A-0",
+      "space": "fjell:s1:Ledger:1:lab_A-0",
+      "token": "[\"statement\",\"2026-11\",[\"account\",\"acct-7\"]]",
+      "owner": "[\"account\",\"acct-7\"]",
+      "item": {
+        "key": {
+          "kt": "statement",
+          "pk": "2026-11",
+          "loc": [
+            {
+              "kt": "account",
+              "lk": "acct-7"
+            }
+          ]
+        },
+        "events": {
+          "created": {
+            "at": "2026-11-02T09:15:00.000Z"
+          },
+          "updated": {
+            "at": "2026-11-02T09:15:00.000Z"
+          },
+          "deleted": {
+            "at": null
+          }
+        },
+        "status": "open"
+      },
+      "body": "{\"item\":{\"events\":{\"created\":{\"at\":\"2026-11-02T09:15:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-11-02T09:15:00.000Z\"}},\"key\":{\"kt\":\"statement\",\"loc\":[{\"kt\":\"account\",\"lk\":\"acct-7\"}],\"pk\":\"2026-11\"},\"status\":\"open\"},\"space\":\"fjell:s1:Ledger:1:lab_A-0\"}"
+    },
+    {
+      "domain": "ledger",
+      "scope": "lab_A-0",
+      "space": "fjell:s1:Ledger:1:lab_A-0",
+      "token": "[\"entry\",0,[\"statement\",\"2026-11\"],[\"account\",\"acct-7\"]]",
+      "owner": "[\"statement\",\"2026-11\",[\"account\",\"acct-7\"]]",
+      "item": {
+        "key": {
+          "kt": "entry",
+          "pk": 0,
+          "loc": [
+            {
+              "kt": "statement",
+              "lk": "2026-11"
+            },
+            {
+              "kt": "account",
+              "lk": "acct-7"
+            }
+          ]
+        },
+        "events": {
+          "created": {
+            "at": "2026-11-02T09:15:00.000Z"
+          },
+          "updated": {
+            "at": "2026-11-02T09:15:00.000Z"
+          },
+          "deleted": {
+            "at": null
+          }
+        },
+        "amountMinor": -1250,
+        "currency": "USD",
+        "category": "books",
+        "refs": {
+          "merchant": {
+            "key": {
+              "kt": "merchant",
+              "pk": "m-9"
+            }
+          }
+        }
+      },
+      "body": "{\"item\":{\"amountMinor\":-1250,\"category\":\"books\",\"currency\":\"USD\",\"events\":{\"created\":{\"at\":\"2026-11-02T09:15:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-11-02T09:15:00.000Z\"}},\"key\":{\"kt\":\"entry\",\"loc\":[{\"kt\":\"statement\",\"lk\":\"2026-11\"},{\"kt\":\"account\",\"lk\":\"acct-7\"}],\"pk\":0},\"refs\":{\"merchant\":{\"key\":{\"kt\":\"merchant\",\"pk\":\"m-9\"}}}},\"space\":\"fjell:s1:Ledger:1:lab_A-0\"}"
+    },
+    {
+      "domain": "ledger",
+      "scope": "lab_A-0",
+      "space": "fjell:s1:Ledger:1:lab_A-0",
+      "token": "[\"entry\",1,[\"statement\",\"2026-11\"],[\"account\",\"acct-7\"]]",
+      "owner": "[\"statement\",\"2026-11\",[\"account\",\"acct-7\"]]",
+      "item": {
+        "key": {
+          "kt": "entry",
+          "pk": 1,
+          "loc": [
+            {
+              "kt": "statement",
+              "lk": "2026-11"
+            },
+            {
+              "kt": "account",
+              "lk": "acct-7"
+            }
+          ]
+        },
+        "events": {
+          "created": {
+            "at": "2026-11-02T09:15:00.000Z"
+          },
+          "updated": {
+            "at": "2026-11-02T09:15:00.000Z"
+          },
+          "deleted": {
+            "at": null
+          }
+        },
+        "amountMinor": -2300,
+        "currency": "USD",
+        "category": "maps",
+        "refs": {
+          "merchant": {
+            "key": {
+              "kt": "merchant",
+              "pk": "m-9"
+            }
+          }
+        }
+      },
+      "body": "{\"item\":{\"amountMinor\":-2300,\"category\":\"maps\",\"currency\":\"USD\",\"events\":{\"created\":{\"at\":\"2026-11-02T09:15:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-11-02T09:15:00.000Z\"}},\"key\":{\"kt\":\"entry\",\"loc\":[{\"kt\":\"statement\",\"lk\":\"2026-11\"},{\"kt\":\"account\",\"lk\":\"acct-7\"}],\"pk\":1},\"refs\":{\"merchant\":{\"key\":{\"kt\":\"merchant\",\"pk\":\"m-9\"}}}},\"space\":\"fjell:s1:Ledger:1:lab_A-0\"}"
+    },
+    {
+      "domain": "ledger",
+      "scope": "lab_A-0",
+      "space": "fjell:s1:Ledger:1:lab_A-0",
+      "token": "[\"merchant\",\"m-9\"]",
+      "owner": "",
+      "item": {
+        "key": {
+          "kt": "merchant",
+          "pk": "m-9"
+        },
+        "events": {
+          "created": {
+            "at": "2026-11-02T09:15:00.000Z"
+          },
+          "updated": {
+            "at": "2026-11-02T09:15:00.000Z"
+          },
+          "deleted": {
+            "at": null
+          }
+        },
+        "name": "North Pier Books"
+      },
+      "body": "{\"item\":{\"events\":{\"created\":{\"at\":\"2026-11-02T09:15:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-11-02T09:15:00.000Z\"}},\"key\":{\"kt\":\"merchant\",\"pk\":\"m-9\"},\"name\":\"North Pier Books\"},\"space\":\"fjell:s1:Ledger:1:lab_A-0\"}"
+    },
+    {
+      "domain": "ledger",
+      "scope": "lab_A-0",
+      "space": "fjell:s1:Ledger:1:lab_A-0",
+      "token": "[\"entry\",0,[\"statement\",\"♯ 北:ø/☃\"],[\"account\",\"acct-7\"]]",
+      "owner": "[\"statement\",\"♯ 北:ø/☃\",[\"account\",\"acct-7\"]]",
+      "item": {
+        "key": {
+          "kt": "entry",
+          "pk": 0,
+          "loc": [
+            {
+              "kt": "statement",
+              "lk": "♯ 北:ø/☃"
+            },
+            {
+              "kt": "account",
+              "lk": "acct-7"
+            }
+          ]
+        },
+        "events": {
+          "created": {
+            "at": "2026-11-02T09:15:00.000Z"
+          },
+          "updated": {
+            "at": "2026-11-02T09:15:00.000Z"
+          },
+          "deleted": {
+            "at": "2026-11-03T00:00:00.001Z"
+          }
+        },
+        "amountMinor": -9007199254740991,
+        "currency": "USD",
+        "category": "Fjell 🌲\n\"Ålesund\"\\Æ\t&: ?",
+        "refs": {
+          "merchant": {
+            "key": {
+              "kt": "merchant",
+              "pk": "m-9"
+            }
+          }
+        }
+      },
+      "body": "{\"item\":{\"amountMinor\":-9007199254740991,\"category\":\"Fjell 🌲\\n\\\"Ålesund\\\"\\\\Æ\\t&: ?\",\"currency\":\"USD\",\"events\":{\"created\":{\"at\":\"2026-11-02T09:15:00.000Z\"},\"deleted\":{\"at\":\"2026-11-03T00:00:00.001Z\"},\"updated\":{\"at\":\"2026-11-02T09:15:00.000Z\"}},\"key\":{\"kt\":\"entry\",\"loc\":[{\"kt\":\"statement\",\"lk\":\"♯ 北:ø/☃\"},{\"kt\":\"account\",\"lk\":\"acct-7\"}],\"pk\":0},\"refs\":{\"merchant\":{\"key\":{\"kt\":\"merchant\",\"pk\":\"m-9\"}}}},\"space\":\"fjell:s1:Ledger:1:lab_A-0\"}"
+    },
+    {
+      "domain": "ledger",
+      "scope": "lab_A-0",
+      "space": "fjell:s1:Ledger:1:lab_A-0",
+      "token": "[\"account\",\"0\"]",
+      "owner": "",
+      "item": {
+        "key": {
+          "kt": "account",
+          "pk": "0"
+        },
+        "events": {
+          "created": {
+            "at": "2026-11-02T09:15:00.000Z"
+          },
+          "updated": {
+            "at": "2026-11-02T09:15:00.000Z"
+          },
+          "deleted": {
+            "at": null
+          }
+        },
+        "label": "Ø\n\n\u001c\t\b\f\r🇳🇴"
+      },
+      "body": "{\"item\":{\"events\":{\"created\":{\"at\":\"2026-11-02T09:15:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-11-02T09:15:00.000Z\"}},\"key\":{\"kt\":\"account\",\"pk\":\"0\"},\"label\":\"Ø\\n\\n\\u001c\\t\\b\\f\\r🇳🇴\"},\"space\":\"fjell:s1:Ledger:1:lab_A-0\"}"
+    },
+    {
+      "domain": "cup",
+      "scope": "lab_A-0",
+      "space": "fjell:s1:Cup:1:lab_A-0",
+      "token": "[\"team\",\"harbor\"]",
+      "owner": "",
+      "item": {
+        "key": {
+          "kt": "team",
+          "pk": "harbor"
+        },
+        "events": {
+          "created": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "updated": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "deleted": {
+            "at": null
+          }
+        },
+        "name": "Harbor FC"
+      },
+      "body": "{\"item\":{\"events\":{\"created\":{\"at\":\"2026-04-01T09:00:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-04-01T09:00:00.000Z\"}},\"key\":{\"kt\":\"team\",\"pk\":\"harbor\"},\"name\":\"Harbor FC\"},\"space\":\"fjell:s1:Cup:1:lab_A-0\"}"
+    },
+    {
+      "domain": "cup",
+      "scope": "lab_A-0",
+      "space": "fjell:s1:Cup:1:lab_A-0",
+      "token": "[\"season\",\"2026\",[\"team\",\"harbor\"]]",
+      "owner": "[\"team\",\"harbor\"]",
+      "item": {
+        "key": {
+          "kt": "season",
+          "pk": "2026",
+          "loc": [
+            {
+              "kt": "team",
+              "lk": "harbor"
+            }
+          ]
+        },
+        "events": {
+          "created": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "updated": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "deleted": {
+            "at": null
+          }
+        },
+        "division": "Open"
+      },
+      "body": "{\"item\":{\"division\":\"Open\",\"events\":{\"created\":{\"at\":\"2026-04-01T09:00:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-04-01T09:00:00.000Z\"}},\"key\":{\"kt\":\"season\",\"loc\":[{\"kt\":\"team\",\"lk\":\"harbor\"}],\"pk\":\"2026\"}},\"space\":\"fjell:s1:Cup:1:lab_A-0\"}"
+    },
+    {
+      "domain": "cup",
+      "scope": "lab_A-0",
+      "space": "fjell:s1:Cup:1:lab_A-0",
+      "token": "[\"player\",\"p7\"]",
+      "owner": "",
+      "item": {
+        "key": {
+          "kt": "player",
+          "pk": "p7"
+        },
+        "events": {
+          "created": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "updated": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "deleted": {
+            "at": null
+          }
+        },
+        "name": "Mina Solberg"
+      },
+      "body": "{\"item\":{\"events\":{\"created\":{\"at\":\"2026-04-01T09:00:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-04-01T09:00:00.000Z\"}},\"key\":{\"kt\":\"player\",\"pk\":\"p7\"},\"name\":\"Mina Solberg\"},\"space\":\"fjell:s1:Cup:1:lab_A-0\"}"
+    },
+    {
+      "domain": "cup",
+      "scope": "lab_A-0",
+      "space": "fjell:s1:Cup:1:lab_A-0",
+      "token": "[\"registration\",0,[\"season\",\"2026\"],[\"team\",\"harbor\"]]",
+      "owner": "[\"season\",\"2026\",[\"team\",\"harbor\"]]",
+      "item": {
+        "key": {
+          "kt": "registration",
+          "pk": 0,
+          "loc": [
+            {
+              "kt": "season",
+              "lk": "2026"
+            },
+            {
+              "kt": "team",
+              "lk": "harbor"
+            }
+          ]
+        },
+        "events": {
+          "created": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "updated": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "deleted": {
+            "at": null
+          }
+        },
+        "refs": {
+          "player": {
+            "key": {
+              "kt": "player",
+              "pk": "p7"
+            }
+          }
+        },
+        "shirt": 7,
+        "position": "Forward",
+        "start": "2026-04-01T09:00:00.000Z",
+        "end": null
+      },
+      "body": "{\"item\":{\"end\":null,\"events\":{\"created\":{\"at\":\"2026-04-01T09:00:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-04-01T09:00:00.000Z\"}},\"key\":{\"kt\":\"registration\",\"loc\":[{\"kt\":\"season\",\"lk\":\"2026\"},{\"kt\":\"team\",\"lk\":\"harbor\"}],\"pk\":0},\"position\":\"Forward\",\"refs\":{\"player\":{\"key\":{\"kt\":\"player\",\"pk\":\"p7\"}}},\"shirt\":7,\"start\":\"2026-04-01T09:00:00.000Z\"},\"space\":\"fjell:s1:Cup:1:lab_A-0\"}"
+    },
+    {
+      "domain": "cup",
+      "scope": "lab_A-0",
+      "space": "fjell:s1:Cup:1:lab_A-0",
+      "token": "[\"player\",\"p8\"]",
+      "owner": "",
+      "item": {
+        "key": {
+          "kt": "player",
+          "pk": "p8"
+        },
+        "events": {
+          "created": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "updated": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "deleted": {
+            "at": null
+          }
+        },
+        "name": "Jon Dahl"
+      },
+      "body": "{\"item\":{\"events\":{\"created\":{\"at\":\"2026-04-01T09:00:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-04-01T09:00:00.000Z\"}},\"key\":{\"kt\":\"player\",\"pk\":\"p8\"},\"name\":\"Jon Dahl\"},\"space\":\"fjell:s1:Cup:1:lab_A-0\"}"
+    },
+    {
+      "domain": "cup",
+      "scope": "lab_A-0",
+      "space": "fjell:s1:Cup:1:lab_A-0",
+      "token": "[\"registration\",1,[\"season\",\"2026\"],[\"team\",\"harbor\"]]",
+      "owner": "[\"season\",\"2026\",[\"team\",\"harbor\"]]",
+      "item": {
+        "key": {
+          "kt": "registration",
+          "pk": 1,
+          "loc": [
+            {
+              "kt": "season",
+              "lk": "2026"
+            },
+            {
+              "kt": "team",
+              "lk": "harbor"
+            }
+          ]
+        },
+        "events": {
+          "created": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "updated": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "deleted": {
+            "at": null
+          }
+        },
+        "refs": {
+          "player": {
+            "key": {
+              "kt": "player",
+              "pk": "p8"
+            }
+          }
+        },
+        "shirt": 1,
+        "position": "Keeper",
+        "start": "2026-04-01T09:00:00.000Z",
+        "end": null
+      },
+      "body": "{\"item\":{\"end\":null,\"events\":{\"created\":{\"at\":\"2026-04-01T09:00:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-04-01T09:00:00.000Z\"}},\"key\":{\"kt\":\"registration\",\"loc\":[{\"kt\":\"season\",\"lk\":\"2026\"},{\"kt\":\"team\",\"lk\":\"harbor\"}],\"pk\":1},\"position\":\"Keeper\",\"refs\":{\"player\":{\"key\":{\"kt\":\"player\",\"pk\":\"p8\"}}},\"shirt\":1,\"start\":\"2026-04-01T09:00:00.000Z\"},\"space\":\"fjell:s1:Cup:1:lab_A-0\"}"
+    },
+    {
+      "domain": "cup",
+      "scope": "lab_A-0",
+      "space": "fjell:s1:Cup:1:lab_A-0",
+      "token": "[\"player\",\"p9\"]",
+      "owner": "",
+      "item": {
+        "key": {
+          "kt": "player",
+          "pk": "p9"
+        },
+        "events": {
+          "created": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "updated": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "deleted": {
+            "at": null
+          }
+        },
+        "name": "Liv Fosse"
+      },
+      "body": "{\"item\":{\"events\":{\"created\":{\"at\":\"2026-04-01T09:00:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-04-01T09:00:00.000Z\"}},\"key\":{\"kt\":\"player\",\"pk\":\"p9\"},\"name\":\"Liv Fosse\"},\"space\":\"fjell:s1:Cup:1:lab_A-0\"}"
+    },
+    {
+      "domain": "cup",
+      "scope": "lab_A-0",
+      "space": "fjell:s1:Cup:1:lab_A-0",
+      "token": "[\"registration\",2,[\"season\",\"2026\"],[\"team\",\"harbor\"]]",
+      "owner": "[\"season\",\"2026\",[\"team\",\"harbor\"]]",
+      "item": {
+        "key": {
+          "kt": "registration",
+          "pk": 2,
+          "loc": [
+            {
+              "kt": "season",
+              "lk": "2026"
+            },
+            {
+              "kt": "team",
+              "lk": "harbor"
+            }
+          ]
+        },
+        "events": {
+          "created": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "updated": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "deleted": {
+            "at": null
+          }
+        },
+        "refs": {
+          "player": {
+            "key": {
+              "kt": "player",
+              "pk": "p9"
+            }
+          }
+        },
+        "shirt": 9,
+        "position": "Midfield",
+        "start": "2026-04-01T09:00:00.000Z",
+        "end": null
+      },
+      "body": "{\"item\":{\"end\":null,\"events\":{\"created\":{\"at\":\"2026-04-01T09:00:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-04-01T09:00:00.000Z\"}},\"key\":{\"kt\":\"registration\",\"loc\":[{\"kt\":\"season\",\"lk\":\"2026\"},{\"kt\":\"team\",\"lk\":\"harbor\"}],\"pk\":2},\"position\":\"Midfield\",\"refs\":{\"player\":{\"key\":{\"kt\":\"player\",\"pk\":\"p9\"}}},\"shirt\":9,\"start\":\"2026-04-01T09:00:00.000Z\"},\"space\":\"fjell:s1:Cup:1:lab_A-0\"}"
+    },
+    {
+      "domain": "cup",
+      "scope": "lab_A-0",
+      "space": "fjell:s1:Cup:1:lab_A-0",
+      "token": "[\"player\",\"p10\"]",
+      "owner": "",
+      "item": {
+        "key": {
+          "kt": "player",
+          "pk": "p10"
+        },
+        "events": {
+          "created": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "updated": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "deleted": {
+            "at": null
+          }
+        },
+        "name": "Runa Berg"
+      },
+      "body": "{\"item\":{\"events\":{\"created\":{\"at\":\"2026-04-01T09:00:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-04-01T09:00:00.000Z\"}},\"key\":{\"kt\":\"player\",\"pk\":\"p10\"},\"name\":\"Runa Berg\"},\"space\":\"fjell:s1:Cup:1:lab_A-0\"}"
+    },
+    {
+      "domain": "cup",
+      "scope": "lab_A-0",
+      "space": "fjell:s1:Cup:1:lab_A-0",
+      "token": "[\"registration\",3,[\"season\",\"2026\"],[\"team\",\"harbor\"]]",
+      "owner": "[\"season\",\"2026\",[\"team\",\"harbor\"]]",
+      "item": {
+        "key": {
+          "kt": "registration",
+          "pk": 3,
+          "loc": [
+            {
+              "kt": "season",
+              "lk": "2026"
+            },
+            {
+              "kt": "team",
+              "lk": "harbor"
+            }
+          ]
+        },
+        "events": {
+          "created": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "updated": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "deleted": {
+            "at": null
+          }
+        },
+        "refs": {
+          "player": {
+            "key": {
+              "kt": "player",
+              "pk": "p10"
+            }
+          }
+        },
+        "shirt": 4,
+        "position": "Defender",
+        "start": "2026-04-01T09:00:00.000Z",
+        "end": null
+      },
+      "body": "{\"item\":{\"end\":null,\"events\":{\"created\":{\"at\":\"2026-04-01T09:00:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-04-01T09:00:00.000Z\"}},\"key\":{\"kt\":\"registration\",\"loc\":[{\"kt\":\"season\",\"lk\":\"2026\"},{\"kt\":\"team\",\"lk\":\"harbor\"}],\"pk\":3},\"position\":\"Defender\",\"refs\":{\"player\":{\"key\":{\"kt\":\"player\",\"pk\":\"p10\"}}},\"shirt\":4,\"start\":\"2026-04-01T09:00:00.000Z\"},\"space\":\"fjell:s1:Cup:1:lab_A-0\"}"
+    },
+    {
+      "domain": "cup",
+      "scope": "lab_A-0",
+      "space": "fjell:s1:Cup:1:lab_A-0",
+      "token": "[\"team\",\"summit\"]",
+      "owner": "",
+      "item": {
+        "key": {
+          "kt": "team",
+          "pk": "summit"
+        },
+        "events": {
+          "created": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "updated": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "deleted": {
+            "at": null
+          }
+        },
+        "name": "Summit FC"
+      },
+      "body": "{\"item\":{\"events\":{\"created\":{\"at\":\"2026-04-01T09:00:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-04-01T09:00:00.000Z\"}},\"key\":{\"kt\":\"team\",\"pk\":\"summit\"},\"name\":\"Summit FC\"},\"space\":\"fjell:s1:Cup:1:lab_A-0\"}"
+    },
+    {
+      "domain": "cup",
+      "scope": "lab_A-0",
+      "space": "fjell:s1:Cup:1:lab_A-0",
+      "token": "[\"season\",\"2026\",[\"team\",\"summit\"]]",
+      "owner": "[\"team\",\"summit\"]",
+      "item": {
+        "key": {
+          "kt": "season",
+          "pk": "2026",
+          "loc": [
+            {
+              "kt": "team",
+              "lk": "summit"
+            }
+          ]
+        },
+        "events": {
+          "created": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "updated": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "deleted": {
+            "at": null
+          }
+        },
+        "division": "Open"
+      },
+      "body": "{\"item\":{\"division\":\"Open\",\"events\":{\"created\":{\"at\":\"2026-04-01T09:00:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-04-01T09:00:00.000Z\"}},\"key\":{\"kt\":\"season\",\"loc\":[{\"kt\":\"team\",\"lk\":\"summit\"}],\"pk\":\"2026\"}},\"space\":\"fjell:s1:Cup:1:lab_A-0\"}"
+    },
+    {
+      "domain": "cup",
+      "scope": "lab_A-0",
+      "space": "fjell:s1:Cup:1:lab_A-0",
+      "token": "[\"player\",\"p11\"]",
+      "owner": "",
+      "item": {
+        "key": {
+          "kt": "player",
+          "pk": "p11"
+        },
+        "events": {
+          "created": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "updated": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "deleted": {
+            "at": null
+          }
+        },
+        "name": "Eli Nord"
+      },
+      "body": "{\"item\":{\"events\":{\"created\":{\"at\":\"2026-04-01T09:00:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-04-01T09:00:00.000Z\"}},\"key\":{\"kt\":\"player\",\"pk\":\"p11\"},\"name\":\"Eli Nord\"},\"space\":\"fjell:s1:Cup:1:lab_A-0\"}"
+    },
+    {
+      "domain": "cup",
+      "scope": "lab_A-0",
+      "space": "fjell:s1:Cup:1:lab_A-0",
+      "token": "[\"registration\",0,[\"season\",\"2026\"],[\"team\",\"summit\"]]",
+      "owner": "[\"season\",\"2026\",[\"team\",\"summit\"]]",
+      "item": {
+        "key": {
+          "kt": "registration",
+          "pk": 0,
+          "loc": [
+            {
+              "kt": "season",
+              "lk": "2026"
+            },
+            {
+              "kt": "team",
+              "lk": "summit"
+            }
+          ]
+        },
+        "events": {
+          "created": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "updated": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "deleted": {
+            "at": null
+          }
+        },
+        "refs": {
+          "player": {
+            "key": {
+              "kt": "player",
+              "pk": "p11"
+            }
+          }
+        },
+        "shirt": 7,
+        "position": "Forward",
+        "start": "2026-04-01T09:00:00.000Z",
+        "end": null
+      },
+      "body": "{\"item\":{\"end\":null,\"events\":{\"created\":{\"at\":\"2026-04-01T09:00:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-04-01T09:00:00.000Z\"}},\"key\":{\"kt\":\"registration\",\"loc\":[{\"kt\":\"season\",\"lk\":\"2026\"},{\"kt\":\"team\",\"lk\":\"summit\"}],\"pk\":0},\"position\":\"Forward\",\"refs\":{\"player\":{\"key\":{\"kt\":\"player\",\"pk\":\"p11\"}}},\"shirt\":7,\"start\":\"2026-04-01T09:00:00.000Z\"},\"space\":\"fjell:s1:Cup:1:lab_A-0\"}"
+    },
+    {
+      "domain": "cup",
+      "scope": "lab_A-0",
+      "space": "fjell:s1:Cup:1:lab_A-0",
+      "token": "[\"player\",\"p12\"]",
+      "owner": "",
+      "item": {
+        "key": {
+          "kt": "player",
+          "pk": "p12"
+        },
+        "events": {
+          "created": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "updated": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "deleted": {
+            "at": null
+          }
+        },
+        "name": "Ola Vik"
+      },
+      "body": "{\"item\":{\"events\":{\"created\":{\"at\":\"2026-04-01T09:00:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-04-01T09:00:00.000Z\"}},\"key\":{\"kt\":\"player\",\"pk\":\"p12\"},\"name\":\"Ola Vik\"},\"space\":\"fjell:s1:Cup:1:lab_A-0\"}"
+    },
+    {
+      "domain": "cup",
+      "scope": "lab_A-0",
+      "space": "fjell:s1:Cup:1:lab_A-0",
+      "token": "[\"registration\",1,[\"season\",\"2026\"],[\"team\",\"summit\"]]",
+      "owner": "[\"season\",\"2026\",[\"team\",\"summit\"]]",
+      "item": {
+        "key": {
+          "kt": "registration",
+          "pk": 1,
+          "loc": [
+            {
+              "kt": "season",
+              "lk": "2026"
+            },
+            {
+              "kt": "team",
+              "lk": "summit"
+            }
+          ]
+        },
+        "events": {
+          "created": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "updated": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "deleted": {
+            "at": null
+          }
+        },
+        "refs": {
+          "player": {
+            "key": {
+              "kt": "player",
+              "pk": "p12"
+            }
+          }
+        },
+        "shirt": 1,
+        "position": "Keeper",
+        "start": "2026-04-01T09:00:00.000Z",
+        "end": null
+      },
+      "body": "{\"item\":{\"end\":null,\"events\":{\"created\":{\"at\":\"2026-04-01T09:00:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-04-01T09:00:00.000Z\"}},\"key\":{\"kt\":\"registration\",\"loc\":[{\"kt\":\"season\",\"lk\":\"2026\"},{\"kt\":\"team\",\"lk\":\"summit\"}],\"pk\":1},\"position\":\"Keeper\",\"refs\":{\"player\":{\"key\":{\"kt\":\"player\",\"pk\":\"p12\"}}},\"shirt\":1,\"start\":\"2026-04-01T09:00:00.000Z\"},\"space\":\"fjell:s1:Cup:1:lab_A-0\"}"
+    },
+    {
+      "domain": "cup",
+      "scope": "lab_A-0",
+      "space": "fjell:s1:Cup:1:lab_A-0",
+      "token": "[\"player\",\"p13\"]",
+      "owner": "",
+      "item": {
+        "key": {
+          "kt": "player",
+          "pk": "p13"
+        },
+        "events": {
+          "created": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "updated": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "deleted": {
+            "at": null
+          }
+        },
+        "name": "Ida Lund"
+      },
+      "body": "{\"item\":{\"events\":{\"created\":{\"at\":\"2026-04-01T09:00:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-04-01T09:00:00.000Z\"}},\"key\":{\"kt\":\"player\",\"pk\":\"p13\"},\"name\":\"Ida Lund\"},\"space\":\"fjell:s1:Cup:1:lab_A-0\"}"
+    },
+    {
+      "domain": "cup",
+      "scope": "lab_A-0",
+      "space": "fjell:s1:Cup:1:lab_A-0",
+      "token": "[\"registration\",2,[\"season\",\"2026\"],[\"team\",\"summit\"]]",
+      "owner": "[\"season\",\"2026\",[\"team\",\"summit\"]]",
+      "item": {
+        "key": {
+          "kt": "registration",
+          "pk": 2,
+          "loc": [
+            {
+              "kt": "season",
+              "lk": "2026"
+            },
+            {
+              "kt": "team",
+              "lk": "summit"
+            }
+          ]
+        },
+        "events": {
+          "created": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "updated": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "deleted": {
+            "at": null
+          }
+        },
+        "refs": {
+          "player": {
+            "key": {
+              "kt": "player",
+              "pk": "p13"
+            }
+          }
+        },
+        "shirt": 10,
+        "position": "Midfield",
+        "start": "2026-04-01T09:00:00.000Z",
+        "end": null
+      },
+      "body": "{\"item\":{\"end\":null,\"events\":{\"created\":{\"at\":\"2026-04-01T09:00:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-04-01T09:00:00.000Z\"}},\"key\":{\"kt\":\"registration\",\"loc\":[{\"kt\":\"season\",\"lk\":\"2026\"},{\"kt\":\"team\",\"lk\":\"summit\"}],\"pk\":2},\"position\":\"Midfield\",\"refs\":{\"player\":{\"key\":{\"kt\":\"player\",\"pk\":\"p13\"}}},\"shirt\":10,\"start\":\"2026-04-01T09:00:00.000Z\"},\"space\":\"fjell:s1:Cup:1:lab_A-0\"}"
+    },
+    {
+      "domain": "cup",
+      "scope": "lab_A-0",
+      "space": "fjell:s1:Cup:1:lab_A-0",
+      "token": "[\"player\",\"p14\"]",
+      "owner": "",
+      "item": {
+        "key": {
+          "kt": "player",
+          "pk": "p14"
+        },
+        "events": {
+          "created": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "updated": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "deleted": {
+            "at": null
+          }
+        },
+        "name": "Max Foss"
+      },
+      "body": "{\"item\":{\"events\":{\"created\":{\"at\":\"2026-04-01T09:00:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-04-01T09:00:00.000Z\"}},\"key\":{\"kt\":\"player\",\"pk\":\"p14\"},\"name\":\"Max Foss\"},\"space\":\"fjell:s1:Cup:1:lab_A-0\"}"
+    },
+    {
+      "domain": "cup",
+      "scope": "lab_A-0",
+      "space": "fjell:s1:Cup:1:lab_A-0",
+      "token": "[\"registration\",3,[\"season\",\"2026\"],[\"team\",\"summit\"]]",
+      "owner": "[\"season\",\"2026\",[\"team\",\"summit\"]]",
+      "item": {
+        "key": {
+          "kt": "registration",
+          "pk": 3,
+          "loc": [
+            {
+              "kt": "season",
+              "lk": "2026"
+            },
+            {
+              "kt": "team",
+              "lk": "summit"
+            }
+          ]
+        },
+        "events": {
+          "created": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "updated": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "deleted": {
+            "at": null
+          }
+        },
+        "refs": {
+          "player": {
+            "key": {
+              "kt": "player",
+              "pk": "p14"
+            }
+          }
+        },
+        "shirt": 4,
+        "position": "Defender",
+        "start": "2026-04-01T09:00:00.000Z",
+        "end": null
+      },
+      "body": "{\"item\":{\"end\":null,\"events\":{\"created\":{\"at\":\"2026-04-01T09:00:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-04-01T09:00:00.000Z\"}},\"key\":{\"kt\":\"registration\",\"loc\":[{\"kt\":\"season\",\"lk\":\"2026\"},{\"kt\":\"team\",\"lk\":\"summit\"}],\"pk\":3},\"position\":\"Defender\",\"refs\":{\"player\":{\"key\":{\"kt\":\"player\",\"pk\":\"p14\"}}},\"shirt\":4,\"start\":\"2026-04-01T09:00:00.000Z\"},\"space\":\"fjell:s1:Cup:1:lab_A-0\"}"
+    },
+    {
+      "domain": "cup",
+      "scope": "lab_A-0",
+      "space": "fjell:s1:Cup:1:lab_A-0",
+      "token": "[\"match\",\"m42\"]",
+      "owner": "",
+      "item": {
+        "key": {
+          "kt": "match",
+          "pk": "m42"
+        },
+        "events": {
+          "created": {
+            "at": "2026-06-14T14:00:00.000Z"
+          },
+          "updated": {
+            "at": "2026-06-14T14:00:00.000Z"
+          },
+          "deleted": {
+            "at": null
+          }
+        },
+        "kickoff": "2026-06-14T14:00:00.000Z",
+        "refs": {
+          "home": {
+            "key": {
+              "kt": "team",
+              "pk": "harbor"
+            }
+          },
+          "away": {
+            "key": {
+              "kt": "team",
+              "pk": "summit"
+            }
+          }
+        }
+      },
+      "body": "{\"item\":{\"events\":{\"created\":{\"at\":\"2026-06-14T14:00:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-06-14T14:00:00.000Z\"}},\"key\":{\"kt\":\"match\",\"pk\":\"m42\"},\"kickoff\":\"2026-06-14T14:00:00.000Z\",\"refs\":{\"away\":{\"key\":{\"kt\":\"team\",\"pk\":\"summit\"}},\"home\":{\"key\":{\"kt\":\"team\",\"pk\":\"harbor\"}}}},\"space\":\"fjell:s1:Cup:1:lab_A-0\"}"
+    },
+    {
+      "domain": "cup",
+      "scope": "lab_A-0",
+      "space": "fjell:s1:Cup:1:lab_A-0",
+      "token": "[\"appearance\",0,[\"match\",\"m42\"]]",
+      "owner": "[\"match\",\"m42\"]",
+      "item": {
+        "key": {
+          "kt": "appearance",
+          "pk": 0,
+          "loc": [
+            {
+              "kt": "match",
+              "lk": "m42"
+            }
+          ]
+        },
+        "events": {
+          "created": {
+            "at": "2026-06-14T14:00:00.000Z"
+          },
+          "updated": {
+            "at": "2026-06-14T14:00:00.000Z"
+          },
+          "deleted": {
+            "at": null
+          }
+        },
+        "shirt": 7,
+        "goals": 1,
+        "refs": {
+          "registration": {
+            "key": {
+              "kt": "registration",
+              "pk": 0,
+              "loc": [
+                {
+                  "kt": "season",
+                  "lk": "2026"
+                },
+                {
+                  "kt": "team",
+                  "lk": "harbor"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "body": "{\"item\":{\"events\":{\"created\":{\"at\":\"2026-06-14T14:00:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-06-14T14:00:00.000Z\"}},\"goals\":1,\"key\":{\"kt\":\"appearance\",\"loc\":[{\"kt\":\"match\",\"lk\":\"m42\"}],\"pk\":0},\"refs\":{\"registration\":{\"key\":{\"kt\":\"registration\",\"loc\":[{\"kt\":\"season\",\"lk\":\"2026\"},{\"kt\":\"team\",\"lk\":\"harbor\"}],\"pk\":0}}},\"shirt\":7},\"space\":\"fjell:s1:Cup:1:lab_A-0\"}"
+    },
+    {
+      "domain": "cup",
+      "scope": "lab_A-0",
+      "space": "fjell:s1:Cup:1:lab_A-0",
+      "token": "[\"appearance\",1,[\"match\",\"m42\"]]",
+      "owner": "[\"match\",\"m42\"]",
+      "item": {
+        "key": {
+          "kt": "appearance",
+          "pk": 1,
+          "loc": [
+            {
+              "kt": "match",
+              "lk": "m42"
+            }
+          ]
+        },
+        "events": {
+          "created": {
+            "at": "2026-06-14T14:00:00.000Z"
+          },
+          "updated": {
+            "at": "2026-06-14T14:00:00.000Z"
+          },
+          "deleted": {
+            "at": null
+          }
+        },
+        "shirt": 1,
+        "goals": 0,
+        "refs": {
+          "registration": {
+            "key": {
+              "kt": "registration",
+              "pk": 1,
+              "loc": [
+                {
+                  "kt": "season",
+                  "lk": "2026"
+                },
+                {
+                  "kt": "team",
+                  "lk": "harbor"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "body": "{\"item\":{\"events\":{\"created\":{\"at\":\"2026-06-14T14:00:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-06-14T14:00:00.000Z\"}},\"goals\":0,\"key\":{\"kt\":\"appearance\",\"loc\":[{\"kt\":\"match\",\"lk\":\"m42\"}],\"pk\":1},\"refs\":{\"registration\":{\"key\":{\"kt\":\"registration\",\"loc\":[{\"kt\":\"season\",\"lk\":\"2026\"},{\"kt\":\"team\",\"lk\":\"harbor\"}],\"pk\":1}}},\"shirt\":1},\"space\":\"fjell:s1:Cup:1:lab_A-0\"}"
+    },
+    {
+      "domain": "cup",
+      "scope": "lab_A-0",
+      "space": "fjell:s1:Cup:1:lab_A-0",
+      "token": "[\"appearance\",2,[\"match\",\"m42\"]]",
+      "owner": "[\"match\",\"m42\"]",
+      "item": {
+        "key": {
+          "kt": "appearance",
+          "pk": 2,
+          "loc": [
+            {
+              "kt": "match",
+              "lk": "m42"
+            }
+          ]
+        },
+        "events": {
+          "created": {
+            "at": "2026-06-14T14:00:00.000Z"
+          },
+          "updated": {
+            "at": "2026-06-14T14:00:00.000Z"
+          },
+          "deleted": {
+            "at": null
+          }
+        },
+        "shirt": 9,
+        "goals": 1,
+        "refs": {
+          "registration": {
+            "key": {
+              "kt": "registration",
+              "pk": 2,
+              "loc": [
+                {
+                  "kt": "season",
+                  "lk": "2026"
+                },
+                {
+                  "kt": "team",
+                  "lk": "harbor"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "body": "{\"item\":{\"events\":{\"created\":{\"at\":\"2026-06-14T14:00:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-06-14T14:00:00.000Z\"}},\"goals\":1,\"key\":{\"kt\":\"appearance\",\"loc\":[{\"kt\":\"match\",\"lk\":\"m42\"}],\"pk\":2},\"refs\":{\"registration\":{\"key\":{\"kt\":\"registration\",\"loc\":[{\"kt\":\"season\",\"lk\":\"2026\"},{\"kt\":\"team\",\"lk\":\"harbor\"}],\"pk\":2}}},\"shirt\":9},\"space\":\"fjell:s1:Cup:1:lab_A-0\"}"
+    },
+    {
+      "domain": "cup",
+      "scope": "lab_A-0",
+      "space": "fjell:s1:Cup:1:lab_A-0",
+      "token": "[\"appearance\",3,[\"match\",\"m42\"]]",
+      "owner": "[\"match\",\"m42\"]",
+      "item": {
+        "key": {
+          "kt": "appearance",
+          "pk": 3,
+          "loc": [
+            {
+              "kt": "match",
+              "lk": "m42"
+            }
+          ]
+        },
+        "events": {
+          "created": {
+            "at": "2026-06-14T14:00:00.000Z"
+          },
+          "updated": {
+            "at": "2026-06-14T14:00:00.000Z"
+          },
+          "deleted": {
+            "at": null
+          }
+        },
+        "shirt": 7,
+        "goals": 1,
+        "refs": {
+          "registration": {
+            "key": {
+              "kt": "registration",
+              "pk": 0,
+              "loc": [
+                {
+                  "kt": "season",
+                  "lk": "2026"
+                },
+                {
+                  "kt": "team",
+                  "lk": "summit"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "body": "{\"item\":{\"events\":{\"created\":{\"at\":\"2026-06-14T14:00:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-06-14T14:00:00.000Z\"}},\"goals\":1,\"key\":{\"kt\":\"appearance\",\"loc\":[{\"kt\":\"match\",\"lk\":\"m42\"}],\"pk\":3},\"refs\":{\"registration\":{\"key\":{\"kt\":\"registration\",\"loc\":[{\"kt\":\"season\",\"lk\":\"2026\"},{\"kt\":\"team\",\"lk\":\"summit\"}],\"pk\":0}}},\"shirt\":7},\"space\":\"fjell:s1:Cup:1:lab_A-0\"}"
+    },
+    {
+      "domain": "cup",
+      "scope": "lab_A-0",
+      "space": "fjell:s1:Cup:1:lab_A-0",
+      "token": "[\"appearance\",4,[\"match\",\"m42\"]]",
+      "owner": "[\"match\",\"m42\"]",
+      "item": {
+        "key": {
+          "kt": "appearance",
+          "pk": 4,
+          "loc": [
+            {
+              "kt": "match",
+              "lk": "m42"
+            }
+          ]
+        },
+        "events": {
+          "created": {
+            "at": "2026-06-14T14:00:00.000Z"
+          },
+          "updated": {
+            "at": "2026-06-14T14:00:00.000Z"
+          },
+          "deleted": {
+            "at": null
+          }
+        },
+        "shirt": 1,
+        "goals": 0,
+        "refs": {
+          "registration": {
+            "key": {
+              "kt": "registration",
+              "pk": 1,
+              "loc": [
+                {
+                  "kt": "season",
+                  "lk": "2026"
+                },
+                {
+                  "kt": "team",
+                  "lk": "summit"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "body": "{\"item\":{\"events\":{\"created\":{\"at\":\"2026-06-14T14:00:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-06-14T14:00:00.000Z\"}},\"goals\":0,\"key\":{\"kt\":\"appearance\",\"loc\":[{\"kt\":\"match\",\"lk\":\"m42\"}],\"pk\":4},\"refs\":{\"registration\":{\"key\":{\"kt\":\"registration\",\"loc\":[{\"kt\":\"season\",\"lk\":\"2026\"},{\"kt\":\"team\",\"lk\":\"summit\"}],\"pk\":1}}},\"shirt\":1},\"space\":\"fjell:s1:Cup:1:lab_A-0\"}"
+    },
+    {
+      "domain": "cup",
+      "scope": "lab_A-0",
+      "space": "fjell:s1:Cup:1:lab_A-0",
+      "token": "[\"appearance\",5,[\"match\",\"m42\"]]",
+      "owner": "[\"match\",\"m42\"]",
+      "item": {
+        "key": {
+          "kt": "appearance",
+          "pk": 5,
+          "loc": [
+            {
+              "kt": "match",
+              "lk": "m42"
+            }
+          ]
+        },
+        "events": {
+          "created": {
+            "at": "2026-06-14T14:00:00.000Z"
+          },
+          "updated": {
+            "at": "2026-06-14T14:00:00.000Z"
+          },
+          "deleted": {
+            "at": null
+          }
+        },
+        "shirt": 10,
+        "goals": 0,
+        "refs": {
+          "registration": {
+            "key": {
+              "kt": "registration",
+              "pk": 2,
+              "loc": [
+                {
+                  "kt": "season",
+                  "lk": "2026"
+                },
+                {
+                  "kt": "team",
+                  "lk": "summit"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "body": "{\"item\":{\"events\":{\"created\":{\"at\":\"2026-06-14T14:00:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-06-14T14:00:00.000Z\"}},\"goals\":0,\"key\":{\"kt\":\"appearance\",\"loc\":[{\"kt\":\"match\",\"lk\":\"m42\"}],\"pk\":5},\"refs\":{\"registration\":{\"key\":{\"kt\":\"registration\",\"loc\":[{\"kt\":\"season\",\"lk\":\"2026\"},{\"kt\":\"team\",\"lk\":\"summit\"}],\"pk\":2}}},\"shirt\":10},\"space\":\"fjell:s1:Cup:1:lab_A-0\"}"
+    }
+  ],
+  "invalid": [
+    "",
+    "[]",
+    "null",
+    "{}",
+    "{\"item\":[]}",
+    "{\"item\":{\"amountMinor\":-1250,\"category\":\"books\",\"currency\":\"USD\",\"events\":{\"created\":{\"at\":\"2026-11-02T09:15:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-11-02T09:15:00.000Z\"}},\"key\":{\"kt\":\"entry\",\"loc\":[{\"kt\":\"statement\",\"lk\":\"2026-11\"},{\"kt\":\"account\",\"lk\":\"acct-7\"}],\"pk\":0},\"refs\":{\"merchant\":{\"key\":{\"kt\":\"merchant\",\"pk\":\"m-9\"}}}},\"space\":\"fjell:s1:Ledger:1:lab_A-0\"",
+    "{\"item\":{\"amountMinor\":-1250,\"category\":\"books\",\"currency\":\"USD\",\"events\":{\"created\":{\"at\":\"2026-11-02T09:15:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-11-02T09:15:00.000Z\"}},\"key\":{\"kt\":\"entry\",\"loc\":[{\"kt\":\"statement\",\"lk\":\"2026-11\"},{\"kt\":\"account\",\"lk\":\"acct-7\"}],\"pk\":0},\"refs\":{\"merchant\":{\"key\":{\"kt\":\"merchant\",\"pk\":\"m-9\"}}}},\"space\":\"fjell:s1:Ledger:1:lab_A-0\"}\n",
+    " {\"item\":{\"amountMinor\":-1250,\"category\":\"books\",\"currency\":\"USD\",\"events\":{\"created\":{\"at\":\"2026-11-02T09:15:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-11-02T09:15:00.000Z\"}},\"key\":{\"kt\":\"entry\",\"loc\":[{\"kt\":\"statement\",\"lk\":\"2026-11\"},{\"kt\":\"account\",\"lk\":\"acct-7\"}],\"pk\":0},\"refs\":{\"merchant\":{\"key\":{\"kt\":\"merchant\",\"pk\":\"m-9\"}}}},\"space\":\"fjell:s1:Ledger:1:lab_A-0\"}",
+    "{\"space\":\"wrong\",\"item\":{\"amountMinor\":-1250,\"category\":\"books\",\"currency\":\"USD\",\"events\":{\"created\":{\"at\":\"2026-11-02T09:15:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-11-02T09:15:00.000Z\"}},\"key\":{\"kt\":\"entry\",\"loc\":[{\"kt\":\"statement\",\"lk\":\"2026-11\"},{\"kt\":\"account\",\"lk\":\"acct-7\"}],\"pk\":0},\"refs\":{\"merchant\":{\"key\":{\"kt\":\"merchant\",\"pk\":\"m-9\"}}}},\"space\":\"fjell:s1:Ledger:1:lab_A-0\"}",
+    "{\"item\":{\"amountMinor\":-1250.0,\"category\":\"books\",\"currency\":\"USD\",\"events\":{\"created\":{\"at\":\"2026-11-02T09:15:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-11-02T09:15:00.000Z\"}},\"key\":{\"kt\":\"entry\",\"loc\":[{\"kt\":\"statement\",\"lk\":\"2026-11\"},{\"kt\":\"account\",\"lk\":\"acct-7\"}],\"pk\":0},\"refs\":{\"merchant\":{\"key\":{\"kt\":\"merchant\",\"pk\":\"m-9\"}}}},\"space\":\"fjell:s1:Ledger:1:lab_A-0\"}",
+    "{\"item\":{\"amountMinor\":-1250,\"amountMinor\":-1250,\"category\":\"books\",\"currency\":\"USD\",\"events\":{\"created\":{\"at\":\"2026-11-02T09:15:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-11-02T09:15:00.000Z\"}},\"key\":{\"kt\":\"entry\",\"loc\":[{\"kt\":\"statement\",\"lk\":\"2026-11\"},{\"kt\":\"account\",\"lk\":\"acct-7\"}],\"pk\":0},\"refs\":{\"merchant\":{\"key\":{\"kt\":\"merchant\",\"pk\":\"m-9\"}}}},\"space\":\"fjell:s1:Ledger:1:lab_A-0\"}",
+    "{\"item\":{\"amountMinor\":-1250,\"category\":\"books\",\"currency\":\"USD\",\"events\":{\"created\":{\"at\":\"2026-02-31T09:15:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-02-31T09:15:00.000Z\"}},\"key\":{\"kt\":\"entry\",\"loc\":[{\"kt\":\"statement\",\"lk\":\"2026-11\"},{\"kt\":\"account\",\"lk\":\"acct-7\"}],\"pk\":0},\"refs\":{\"merchant\":{\"key\":{\"kt\":\"merchant\",\"pk\":\"m-9\"}}}},\"space\":\"fjell:s1:Ledger:1:lab_A-0\"}",
+    "{\"item\":{\"amountMinor\":-9007199254740992,\"category\":\"books\",\"currency\":\"USD\",\"events\":{\"created\":{\"at\":\"2026-11-02T09:15:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-11-02T09:15:00.000Z\"}},\"key\":{\"kt\":\"entry\",\"loc\":[{\"kt\":\"statement\",\"lk\":\"2026-11\"},{\"kt\":\"account\",\"lk\":\"acct-7\"}],\"pk\":0},\"refs\":{\"merchant\":{\"key\":{\"kt\":\"merchant\",\"pk\":\"m-9\"}}}},\"space\":\"fjell:s1:Ledger:1:lab_A-0\"}",
+    "{\"item\":{\"amountMinor\":-1250,\"category\":\"books\",\"currency\":\"USD\",\"events\":{\"created\":{\"at\":\"2026-11-02T09:15:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-11-02T09:15:00.000Z\"}},\"key\":{\"kt\":\"entry\",\"loc\":[{\"kt\":\"statement\",\"lk\":\"2026-11\"},{\"kt\":\"account\",\"lk\":\"acct-7\"}],\"pk\":\"0\"},\"refs\":{\"merchant\":{\"key\":{\"kt\":\"merchant\",\"pk\":\"m-9\"}}}},\"space\":\"fjell:s1:Ledger:1:lab_A-0\"}",
+    "{\"item\":{\"amountMinor\":-1250,\"category\":\"\\u0062ooks\",\"currency\":\"USD\",\"events\":{\"created\":{\"at\":\"2026-11-02T09:15:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-11-02T09:15:00.000Z\"}},\"key\":{\"kt\":\"entry\",\"loc\":[{\"kt\":\"statement\",\"lk\":\"2026-11\"},{\"kt\":\"account\",\"lk\":\"acct-7\"}],\"pk\":0},\"refs\":{\"merchant\":{\"key\":{\"kt\":\"merchant\",\"pk\":\"m-9\"}}}},\"space\":\"fjell:s1:Ledger:1:lab_A-0\"}",
+    "{\"item\":{\"amountMinor\":-1250,\"category\":\"\\udfff\",\"currency\":\"USD\",\"events\":{\"created\":{\"at\":\"2026-11-02T09:15:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-11-02T09:15:00.000Z\"}},\"key\":{\"kt\":\"entry\",\"loc\":[{\"kt\":\"statement\",\"lk\":\"2026-11\"},{\"kt\":\"account\",\"lk\":\"acct-7\"}],\"pk\":0},\"refs\":{\"merchant\":{\"key\":{\"kt\":\"merchant\",\"pk\":\"m-9\"}}}},\"space\":\"fjell:s1:Ledger:1:lab_A-0\"}",
+    "{\"item\":{\"amountMinor\":-1250,\"category\":\"\\u0000\",\"currency\":\"USD\",\"events\":{\"created\":{\"at\":\"2026-11-02T09:15:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-11-02T09:15:00.000Z\"}},\"key\":{\"kt\":\"entry\",\"loc\":[{\"kt\":\"statement\",\"lk\":\"2026-11\"},{\"kt\":\"account\",\"lk\":\"acct-7\"}],\"pk\":0},\"refs\":{\"merchant\":{\"key\":{\"kt\":\"merchant\",\"pk\":\"m-9\"}}}},\"space\":\"fjell:s1:Ledger:1:lab_A-0\"}",
+    "{\"item\":{\"amountMinor\":-1250,\"category\":\"books\",\"currency\":\"USD\",\"events\":{\"created\":{\"at\":\"2026-11-02T09:15:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-11-02T09:15:00.000Z\"}},\"key\":{\"kt\":\"entry\",\"loc\":[{\"kt\":\"statement\",\"lk\":\"2026-11\"},{\"kt\":\"account\",\"lk\":\"acct-7\",\"extra\": \"x\"}],\"pk\":0},\"refs\":{\"merchant\":{\"key\":{\"kt\":\"merchant\",\"pk\":\"m-9\"}}}},\"space\":\"fjell:s1:Ledger:1:lab_A-0\"}",
+    "{\"item\":{\"amountMinor\":-1250,\"category\":\"books\",\"currency\":\"USD\",\"events\":{\"created\":{\"at\":\"2026-11-02T09:15:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-11-02T09:15:00.000Z\"}},\"key\":{\"kt\":\"entry\",\"loc\":[{\"kt\":\"statement\",\"lk\":\"2026-11\"},{\"kt\":\"account\",\"lk\":\"acct-7\"}],\"pk\":0},\"refs\":{\"merchant\":{\"key\":{\"kt\":\"merchant\",\"pk\":\"m-9\"}}}},\"space\":\"fjell:s1:Ledger:1:lab_a-0\"}",
+    "{\"item\":{\"amountMinor\":-1250,\"category\":\"books\",\"currency\":\"USD\",\"events\":{\"created\":{\"at\":\"2026-11-02T09:15:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-11-02T09:15:00.000Z\"}},\"key\":{\"kt\":\"entry\",\"loc\":[{\"kt\":\"statement\",\"lk\":\"2026-11\"},{\"kt\":\"account\",\"lk\":\"acct-7\"}],\"pk\":0},\"refs\":{\"merchant\":{\"key\":{\"kt\":\"merchant\",\"pk\":\"m-9\"}}}},\"space\":\"fjell:s1:Ledger:2:lab_A-0\"}",
+    "{\"item\":{\"amountMinor\":-1250,\"category\":\"books\",\"currency\":\"USD\",\"events\":{\"created\":{\"at\":\"2026-11-02T09:15:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-11-02T09:15:00.000Z\"}},\"key\":{\"kt\":\"unknown\",\"loc\":[{\"kt\":\"statement\",\"lk\":\"2026-11\"},{\"kt\":\"account\",\"lk\":\"acct-7\"}],\"pk\":0},\"refs\":{\"merchant\":{\"key\":{\"kt\":\"merchant\",\"pk\":\"m-9\"}}}},\"space\":\"fjell:s1:Ledger:1:lab_A-0\"}",
+    "{\"item\":{\"amountMinor\":-1250,\"category\":\"books\",\"currency\":\"USD\",\"events\":{\"created\":{\"at\":\"2026-11-02T09:15:00.000Z\"},\"deleted\":{\"at\":null},\"updated\":{\"at\":\"2026-11-02T09:15:00.000Z\"}},\"key\":{\"kt\":\"entry\",\"loc\":[{\"kt\":\"statement\",\"lk\":\"2026-11\"},{\"kt\":\"account\",\"lk\":\"acct-7\"}],\"pk\":0},\"refs\":{\"merchant\":{\"key\":{\"kt\":\"merchant\",\"pk\":\"m-9\"}}}},\"aggs\":{},\"space\":\"fjell:s1:Ledger:1:lab_A-0\"}"
+  ]
+}

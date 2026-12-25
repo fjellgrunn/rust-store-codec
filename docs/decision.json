@@ -1,0 +1,18 @@
+{
+  "format": "fjell.selection/1",
+  "component": "store-codec",
+  "repository": "fjellgrunn/rust-store-codec",
+  "language": "rust",
+  "version": "0.1.0",
+  "distribution": "source",
+  "question": "Can another runtime read precisely the record I wrote?",
+  "why": "Two teams can use registration zero in the same season. Store Codec keeps the ID type, both parents and the authorized scope in the address, and checks that the body still belongs there.",
+  "constraints": "For an ordinary local table, a primary key and a database constraint may suffice. For projections, use Fjell Schema. For arbitrary JSON, hydrated graphs, fractional numbers or transparent migration of legacy layouts, choose a different format.",
+  "verify": [
+    "cargo fmt --check && cargo clippy --locked --all-targets -- -D warnings",
+    "cargo test --locked && cargo run --locked --example demo && cargo package --locked --list"
+  ],
+  "example": "examples/demo.rs",
+  "playbook": "docs/playbooks.md",
+  "expected": "The example returns five rows and reads −1250 minor units from entry zero in statement 2026-11, account acct-7."
+}

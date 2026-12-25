@@ -1,0 +1,16 @@
+[package]
+name = "fjell-store-codec"
+description = "Encode full Fjell Items for storage with typed keys, checked parents and isolated namespaces."
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.89"
+license = "Apache-2.0"
+repository = "https://github.com/fjellgrunn/rust-store-codec"
+publish = false
+include = ["src/**", "tests/**", "examples/**", "fixtures/**", "docs/**", "AGENTS.md", "LICENSE", "README.md", "Cargo.toml", "Cargo.lock"]
+
+
+[dependencies]
+serde_json = "1"
+fjell-schema = { git = "https://github.com/fjellgrunn/rust-schema", rev = "83c2099ba65be7fe972e04da649d022b0119ef9b" }
+fjell-types = { git = "https://github.com/fjellgrunn/rust-types", rev = "30fabcb2547019050ce87bb88fb2a0e5c5b86843" }
