@@ -5,8 +5,8 @@
   "language": "rust",
   "version": "0.1.0",
   "distribution": "source",
-  "question": "Can another runtime read precisely the record I wrote?",
-  "why": "Two teams can use registration zero in the same season. Store Codec keeps the ID type, both parents and the authorized scope in the address, and checks that the body still belongs there.",
+  "question": "Do multiple readers need the same physical record address and value encoding?",
+  "why": "Encode complete Items and check the supplied scope, schema version and typed key before returning decoded data.",
   "constraints": "For an ordinary local table, a primary key and a database constraint may suffice. For projections, use Fjell Schema. For arbitrary JSON, hydrated graphs, fractional numbers or transparent migration of legacy layouts, choose a different format.",
   "verify": [
     "cargo fmt --check && cargo clippy --locked --all-targets -- -D warnings",

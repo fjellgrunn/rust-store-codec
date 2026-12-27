@@ -1,10 +1,24 @@
-[![Fjell · Rust · Store Codec](docs/cover.jpg)](https://getfjell.com/)
+# fjell-store-codec · Rust
 
-# Fjell Store Codec for Rust
+Encode complete Items and check the supplied scope, schema version and typed key before returning decoded data.
 
-**Can another runtime read precisely the record I wrote?** Two teams can use registration zero in the same season. Store Codec keeps the ID type, both parents and the authorized scope in the address, and checks that the body still belongs there.
+[Source release 0.1.0](https://github.com/fjellgrunn/rust-store-codec/tree/76282c99f10e72a7dcf1d3153a267ee9643e9eec) · [Tests](tests) · [Integration checks](docs/playbooks.md)
 
-[Runnable example](examples/demo.rs) · [Agent instructions](AGENTS.md) · [Playbooks](docs/playbooks.md) · [Fjell field guide](https://getfjell.com/)
+## Encode and verify an Item
+
+Encode entry `0` under account `A`. Decode it in the same scope and confirm the ID type, parent order and value survive. Repeat under account `B` and require a different address. Refuse an encoded body whose key differs from the requested key.
+
+**Public API** · `StoreCodec`, `Packet`, `label`
+
+## Install in an application
+
+Use Rust 1.89 or later with Git. Add this line under `[dependencies]` in `Cargo.toml`.
+
+```toml
+fjell-store-codec = { git = "https://github.com/fjellgrunn/rust-store-codec", rev = "76282c99f10e72a7dcf1d3153a267ee9643e9eec" }
+```
+
+[API reference](https://getfjell.com/store-codec.html?language=rust) · [Diagram](https://getfjell.com/diagrams.html?language=rust#flow-store-codec) · [Dependencies](https://getfjell.com/architecture.html?language=rust#part-store-codec)
 
 ## Run the example
 
